@@ -1,0 +1,132 @@
+{
+  "T001": {
+    "ai": {
+      "summary": "Yes, we’d like to confirm our booking.",
+      "behaviors": [
+        "Unknown"
+      ],
+      "suggested_actions": [
+        "Manual Review"
+      ],
+      "raw": {
+        "behavior": "Unknown",
+        "proposed_action": "Manual Review",
+        "error": "No connection adapters were found for 'hhttps://api.openai.com/v1'"
+      }
+    },
+    "decision": null,
+    "decided_at": null
+  },
+  "T-1014": {
+    "ai": {
+      "summary": "Outreach sent: 'Dear Lakeside Retreat Team,\n\nWe are reaching out to explore a potential joint pr'. Latest reply from hotel: 'Hello,\n\nThank you for contacting us. This idea sounds promising, and we are open to discussing it further. Please share '.",
+      "behaviors": [
+        "Confirmation",
+        "Escalation",
+        "New Information"
+      ],
+      "suggested_actions": [
+        "Close thread"
+      ],
+      "raw": {
+        "error": "API not configured, using heuristic analysis",
+        "api_key": false,
+        "api_url": false
+      }
+    },
+    "decision": null,
+    "decided_at": null
+  },
+  "T-1016": {
+    "ai": {
+      "summary": "Hello,\n\nThank you for considering us. We are very interested. Could you please send the draft proposal and expected timelines so our management can review before approval?\n\nKind regards,\nForest Edge M...",
+      "behaviors": [
+        "Unknown"
+      ],
+      "suggested_actions": [
+        "Manual Review"
+      ],
+      "raw": {
+        "behavior": "Unknown",
+        "proposed_action": "Manual Review",
+        "error": "429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions"
+      }
+    },
+    "decision": null,
+    "decided_at": null
+  },
+  "T-1015": {
+    "ai": {
+      "summary": "Outreach sent: 'Dear Skyline Hotel Team,\n\nWe would like to propose a collaboration for conferenc'. Latest reply from hotel: 'Dear Team,\n\nUnfortunately, we already have long-term agreements in place with two corporate travel agencies. At this tim'.",
+      "behaviors": [
+        "Confirmation",
+        "Objection"
+      ],
+      "suggested_actions": [
+        "Close thread"
+      ],
+      "raw": {
+        "error": "API not configured, using heuristic analysis",
+        "api_key": false,
+        "api_url": false
+      }
+    },
+    "decision": null,
+    "decided_at": null
+  },
+  "T-1017": {
+    "ai": {
+      "summary": "Outreach sent: 'Hi Serenity Spa Team,\n\nWe would like to collaborate on yoga retreat packages for'. Latest reply from hotel: 'Dear Team,\n\nThis proposal sounds interesting, but our management usually requires a minimum booking guarantee. Could you'.",
+      "behaviors": [
+        "New Information"
+      ],
+      "suggested_actions": [
+        "Update CRM"
+      ],
+      "raw": {
+        "error": "API not configured, using heuristic analysis",
+        "api_key": false,
+        "api_url": false
+      }
+    },
+    "decision": null,
+    "decided_at": null
+  },
+  "T-1018": {
+    "ai": {
+      "summary": "Outreach sent: 'Dear Coral Sands Team,\n\nWe would like to partner with you on a campaign for fami'. Latest reply from hotel: 'Hi Team,\n\nWe appreciate your proposal, but December is already our busiest season. We are unlikely to offer discounted f'.",
+      "behaviors": [
+        "Confirmation",
+        "New Information"
+      ],
+      "suggested_actions": [
+        "Close thread"
+      ],
+      "raw": {
+        "error": "API not configured, using heuristic analysis",
+        "api_key": false,
+        "api_url": false
+      }
+    },
+    "decision": null,
+    "decided_at": null
+  },
+  "T-1019": {
+    "ai": {
+      "summary": "Outreach sent: 'Hello Gourmet Stay Team,\n\nWe are planning a culinary weekend campaign and would '. Latest reply from hotel: 'Dear Outreach Team,\n\nThis sounds like a wonderful initiative. Please contact our F&B Manager, Mr. Rahul Menon (rahul@gou'.",
+      "behaviors": [
+        "Escalation"
+      ],
+      "suggested_actions": [
+        "Forward to Manager"
+      ],
+      "raw": {
+        "error": "API not configured, using heuristic analysis",
+        "api_key": false,
+        "api_url": false
+      }
+    },
+    "decision": null,
+    "decided_at": null
+  }
+}

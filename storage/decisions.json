@@ -1,0 +1,34 @@
+[
+  {
+    "thread_id": "T-1016",
+    "approved": true,
+    "action": "Send appreciation + mark outreach as successful",
+    "behaviors": [
+      "Confirmation"
+    ],
+    "summary": "Outreach sent: 'Dear Forest Edge Team,\n\nWe are planning a marketing campaign around autumn holid'. Latest reply from hotel: 'Hello,\n\nThank you for considering us. We are very interested. Could you please send the draft proposal and expected time'.",
+    "decided_at": "2025-09-14T15:24:09.801656"
+  },
+  {
+    "thread_id": "T-1014",
+    "approved": true,
+    "action": "Send appreciation + mark outreach as successful, Tag support lead and prioritize response, Update CRM notes and route to owner",
+    "behaviors": [
+      "Confirmation",
+      "Escalation",
+      "New Information"
+    ],
+    "summary": "Outreach sent: 'Dear Lakeside Retreat Team,\n\nWe are reaching out to explore a potential joint pr'. Latest reply from hotel: 'Hello,\n\nThank you for contacting us. This idea sounds promising, and we are open to discussing it further. Please share '.",
+    "decided_at": "2025-09-14T15:24:34.505765"
+  },
+  {
+    "thread_id": "T-1015",
+    "approved": true,
+    "action": "Review manually and label",
+    "behaviors": [
+      "Uncategorized"
+    ],
+    "summary": "Outreach sent: 'Dear Skyline Hotel Team,\n\nWe would like to propose a collaboration for conferenc'. Latest reply from hotel: 'Dear Team,\n\nUnfortunately, we already have long-term agreements in place with two corporate travel agencies. At this tim'.",
+    "decided_at": "2025-09-14T15:24:36.955766"
+  }
+]
